@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delux Hotel — Where Luxury Lives</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- FLOATING WHATSAPP -->
+    <a
+      class="float-wa"
+      href="https://wa.me/2348000000000?text=Hello%2C%20I%20want%20to%20make%20a%20reservation%20at%20Delux%20Hotel."
+      target="_blank"
+    >
+      <span class="float-wa-label">Book via WhatsApp</span>
+      💬
+    </a>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a class="logo" href="#home">Delux<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#booking" class="nav-cta">Book Now</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home">
+      <div class="hero-bg-pattern"></div>
+      <div class="hero-lines"></div>
+      <div class="hero-content">
+        <div class="hero-badge">5-Star Luxury Hotel</div>
+        <h1 class="hero-title">Where <em>Luxury</em><br />Finds Its Home</h1>
+        <p class="hero-subtitle">
+          Experience unparalleled comfort, world-class dining, and bespoke
+          hospitality in the heart of the city.
+        </p>
+        <p class="hero-price">Rooms from <strong>₦45,000</strong> / night</p>
+        <div
+          style="
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            animation: fadeUp 1s ease 0.4s both;
+          "
+        >
+          <a
+            href="#booking"
+            class="bw-btn"
+            style="text-decoration: none; font-size: 0.85rem"
+            >Reserve Your Stay</a
+          >
+          <a
+            href="#rooms"
+            style="
+              color: rgba(255, 255, 255, 0.6);
+              text-decoration: none;
+              font-size: 0.85rem;
+              display: flex;
+              align-items: center;
+              gap: 0.4rem;
+              transition: color 0.2s;
+            "
+            onmouseover="this.style.color='#D4AF37'"
+            onmouseout="this.style.color='rgba(255,255,255,0.6)'"
+            >Explore Rooms →</a
+          >
+        </div>
+      </div>
+
+      <!-- BOOKING WIDGET -->
+      <div class="booking-widget">
+        <div class="bw-field">
+          <label>Check-in</label>
+          <input type="date" id="checkin" />
+        </div>
+        <div class="bw-field">
+          <label>Check-out</label>
+          <input type="date" id="checkout" />
+        </div>
+        <div class="bw-field">
+          <label>Guests</label>
+          <select id="guests">
+            <option>1 Guest</option>
+            <option selected>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+          </select>
+        </div>
+        <div class="bw-field">
+          <label>Room Type</label>
+          <select id="roomtype">
+            <option value="45000">Standard Room — ₦45,000/night</option>
+            <option value="75000">Deluxe Room — ₦75,000/night</option>
+            <option value="120000">Executive Suite — ₦120,000/night</option>
+          </select>
+        </div>
+        <div class="bw-price-preview">
+          <label>Total Estimate</label>
+          <div class="price-display" id="totalPrice">₦0</div>
+          <div class="price-nights" id="nightsLabel">Select dates</div>
+        </div>
+        <button class="bw-btn" onclick="scrollToBooking()">
+          Check Availability
+        </button>
+      </div>
+    </section>
+
+    <!-- WHY STAY -->
+    <section id="why">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">
+          An Experience Beyond<br /><em>Ordinary Stays</em>
+        </h2>
+        <div class="gold-line"></div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/5-star-hotel.png"
+                alt="5-star-hotel"
+              />
+            </div>
+            <h3>5-Star Excellence</h3>
+            <p>
+              Award-winning hospitality with personalised service that
+              anticipates your every need before you ask.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/ip-address.png"
+                alt="ip-address"
+              />
+            </div>
+            <h3>Prime Location</h3>
+            <p>
+              Situated in the heart of the city, minutes from business
+              districts, attractions, and the airport.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/noodles.png"
+                alt="noodles"
+              />
+            </div>
+            <h3>World-Class Dining</h3>
+            <p>
+              Three distinct restaurants offering Nigerian, Continental, and
+              Asian cuisine prepared by Michelin-trained chefs.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/purchase-order.png"
+                alt="purchase-order"
+              />
+            </div>
+            <h3>Best Price Direct</h3>
+            <p>
+              Book directly with us and always get the best available rate —
+              guaranteed, with no booking fees.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/flash-on.png"
+                alt="flash-on"
+              />
+            </div>
+            <h3>Swift Check-in</h3>
+            <p>
+              Express check-in and check-out available 24/7. Your time is
+              precious — we honour it.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/cancel-subscription.png"
+                alt="cancel-subscription"
+              />
+            </div>
+            <h3>Flexible Booking</h3>
+            <p>
+              Free cancellation up to 24 hours before arrival. If plans change,
+              we understand.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOMS -->
+    <section id="rooms">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div class="rooms-header">
+          <div>
+            <div class="section-tag">Our Rooms</div>
+            <h2 class="section-title">
+              Find Your Perfect<br /><em>Retreat</em>
+            </h2>
+          </div>
+        </div>
+        <div class="rooms-grid">
+          <div class="room-card" onclick="openModal('standard')">
+            <div class="room-img">
+              <div class="room-img-inner r1">
+                <img src="Image/S-Hotel.jpg" alt="" />
+              </div>
+              <div class="room-badge">Most Popular</div>
+              <div class="room-avail">3 left tonight</div>
+            </div>
+            <div class="room-body">
+              <div class="room-name">Standard Room</div>
+              <div class="room-meta">
+                <span>25m²</span>
+                <span>Queen Bed</span>
+                <span>1–2 Guests</span>
+                <span>City View</span>
+              </div>
+              <div class="room-amenities">
+                <span class="room-amenity">Free Wi-Fi</span>
+                <span class="room-amenity">Air Conditioning</span>
+                <span class="room-amenity">Flat-Screen TV</span>
+                <span class="room-amenity">Mini Bar</span>
+                <span class="room-amenity">Safe</span>
+              </div>
+              <div class="room-footer">
+                <div class="room-price">
+                  <span class="amount">₦45,000</span>
+                  <span class="per"> / night</span>
+                </div>
+                <button class="btn-book">Book Room</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="room-card" onclick="openModal('deluxe')">
+            <div class="room-img">
+              <div class="room-img-inner r2">
+                <img src="Image/1492.jpg" alt="" />
+              </div>
+              <div
+                class="room-badge"
+                style="background: var(--navy); color: var(--gold)"
+              >
+                Best Value
+              </div>
+              <div class="room-avail">2 left tonight</div>
+            </div>
+            <div class="room-body">
+              <div class="room-name">Deluxe Room</div>
+              <div class="room-meta">
+                <span>35m²</span>
+                <span>King Bed</span>
+                <span>1–3 Guests</span>
+                <span>Garden View</span>
+              </div>
+              <div class="room-amenities">
+                <span class="room-amenity">Free Wi-Fi</span>
+                <span class="room-amenity">Breakfast Included</span>
+                <span class="room-amenity">Bathtub</span>
+                <span class="room-amenity">Lounge Area</span>
+                <span class="room-amenity">Room Service</span>
+                <span class="room-amenity">Balcony</span>
+              </div>
+              <div class="room-footer">
+                <div class="room-price">
+                  <span class="amount">₦75,000</span>
+                  <span class="per"> / night</span>
+                </div>
+                <button class="btn-book">Book Room</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="room-card" onclick="openModal('suite')">
+            <div class="room-img">
+              <div class="room-img-inner r3">
+                <img src="Image/Executive-Suite.jpg" alt="" />
+              </div>
+              <div class="room-badge" style="background: var(--gold)">
+                Premium Suite
+              </div>
+              <div class="room-avail">1 left tonight</div>
+            </div>
+            <div class="room-body">
+              <div class="room-name">Executive Suite</div>
+              <div class="room-meta">
+                <span>50m²</span>
+                <span>Super King</span>
+                <span>1–4 Guests</span>
+                <span>Sea View</span>
+              </div>
+              <div class="room-amenities">
+                <span class="room-amenity">Butler Service</span>
+                <span class="room-amenity">Full Breakfast</span>
+                <span class="room-amenity">Jacuzzi</span>
+                <span class="room-amenity">Living Room</span>
+                <span class="room-amenity">Dining Area</span>
+                <span class="room-amenity">Premium Bar</span>
+                <span class="room-amenity">Airport Transfer</span>
+              </div>
+              <div class="room-footer">
+                <div class="room-price">
+                  <span class="amount">₦120,000</span>
+                  <span class="per"> / night</span>
+                </div>
+                <button class="btn-book">Book Suite</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARE TABLE -->
+    <section id="compare">
+      <div style="max-width: 900px; margin: 0 auto">
+        <div class="section-tag">Room Comparison</div>
+        <h2 class="section-title" style="color: white">
+          Compare Our <em>Rooms</em>
+        </h2>
+        <p class="section-sub">
+          Find the room that matches exactly what you need.
+        </p>
+        <div style="overflow-x: auto">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Standard</th>
+                <th class="highlighted-col">Deluxe</th>
+                <th>Suite</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Room Size</td>
+                <td>25m²</td>
+                <td class="highlighted-col">35m²</td>
+                <td>50m²</td>
+              </tr>
+              <tr>
+                <td>Bed Type</td>
+                <td>Queen</td>
+                <td class="highlighted-col">King</td>
+                <td>Super King</td>
+              </tr>
+              <tr>
+                <td>View</td>
+                <td>City</td>
+                <td class="highlighted-col">Garden</td>
+                <td>Sea</td>
+              </tr>
+              <tr>
+                <td>Breakfast Included</td>
+                <td><span class="cross">✕</span></td>
+                <td class="highlighted-col"><span class="check">✓</span></td>
+                <td><span class="check">✓</span></td>
+              </tr>
+              <tr>
+                <td>Bathtub / Jacuzzi</td>
+                <td><span class="cross">✕</span></td>
+                <td class="highlighted-col">Bathtub</td>
+                <td>Jacuzzi</td>
+              </tr>
+              <tr>
+                <td>Lounge / Living Area</td>
+                <td><span class="cross">✕</span></td>
+                <td class="highlighted-col">Lounge</td>
+                <td>Full Living Room</td>
+              </tr>
+              <tr>
+                <td>Butler Service</td>
+                <td><span class="cross">✕</span></td>
+                <td class="highlighted-col"><span class="cross">✕</span></td>
+                <td><span class="check">✓</span></td>
+              </tr>
+              <tr>
+                <td>Airport Transfer</td>
+                <td><span class="cross">✕</span></td>
+                <td class="highlighted-col"><span class="cross">✕</span></td>
+                <td><span class="check">✓</span></td>
+              </tr>
+              <tr>
+                <td>Price per Night</td>
+                <td>₦45,000</td>
+                <td
+                  class="highlighted-col"
+                  style="color: var(--gold); font-weight: 600"
+                >
+                  ₦75,000
+                </td>
+                <td>₦120,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMENITIES -->
+    <section id="amenities">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div class="section-tag">Hotel Amenities</div>
+        <h2 class="section-title">
+          Everything You Need,<br /><em>All in One Place</em>
+        </h2>
+        <div class="gold-line"></div>
+        <div class="amenities-grid">
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/flash-on.png"
+                alt="flash-on"
+              />
+            </div>
+            <h4>High-Speed Wi-Fi</h4>
+            <p>Fibre-optic internet throughout the hotel</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/swimming.png"
+                alt="swimming"
+              />
+            </div>
+            <h4>Swimming Pool</h4>
+            <p>Heated infinity pool open 6am–10pm</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/noodles.png"
+                alt="noodles"
+              />
+            </div>
+            <h4>3 Restaurants</h4>
+            <p>Nigerian, Continental & Asian cuisine</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/airplane-take-off.png"
+                alt="airplane-take-off"
+              />
+            </div>
+            <h4>Airport Shuttle</h4>
+            <p>Complimentary transfers for suite guests</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/dumbbell.png"
+                alt="dumbbell"
+              />
+            </div>
+            <h4>Fitness Centre</h4>
+            <p>24/7 gym with modern equipment</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/city-hall.png"
+                alt="city-hall"
+              />
+            </div>
+            <h4>Conference Hall</h4>
+            <p>Corporate suites for up to 300 delegates</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/spa-flower.png"
+                alt="spa-flower"
+              />
+            </div>
+            <h4>Spa & Wellness</h4>
+            <p>Full-service spa with massages & treatments</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="48"
+                height="48"
+                src="https://img.icons8.com/doodle/48/parking--v1.png"
+                alt="parking--v1"
+              />
+            </div>
+            <h4>Secure Parking</h4>
+            <p>CCTV-monitored valet parking available</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/waiter.png"
+                alt="waiter"
+              />
+            </div>
+            <h4>Room Service</h4>
+            <p>In-room dining available 24 hours</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/brick.png"
+                alt="brick"
+              />
+            </div>
+            <h4>Kids Club</h4>
+            <p>Supervised fun zone for children 3–12</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="48"
+                height="48"
+                src="Image/bar.png"
+                alt=""
+                srcset=""
+              />
+            </div>
+            <h4>Lounge Bar</h4>
+            <p>Premium cocktails and live music nightly</p>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon">
+              <img
+                width="100"
+                height="100"
+                src="https://img.icons8.com/comic/100/appointment-reminders.png"
+                alt="appointment-reminders"
+              />
+            </div>
+            <h4>Concierge</h4>
+            <p>24/7 personalised assistance for guests</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div class="section-tag">Gallery</div>
+        <h2 class="section-title">
+          We Sell <em>Experiences</em>,<br />Not Just Beds
+        </h2>
+        <div class="gallery-tabs">
+          <button class="gallery-tab active">All</button>
+          <button class="gallery-tab">Rooms</button>
+          <button class="gallery-tab">Restaurant</button>
+          <button class="gallery-tab">Pool</button>
+          <button class="gallery-tab">Lobby</button>
+          <button class="gallery-tab">Exterior</button>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="gallery-item-inner g1">
+              <img src="Image/Executive-Suite.jpg" alt="" />
+            </div>
+            <div class="gallery-overlay">
+              <span class="gallery-label">Executive Suite</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-item-inner g2">
+              <img src="Image/Dine.jpg" alt="" />
+            </div>
+            <div class="gallery-overlay">
+              <span class="gallery-label">The Grand Restaurant</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-item-inner g3">
+              <img src="Image/Swim.jpg" alt="" />
+            </div>
+            <div class="gallery-overlay">
+              <span class="gallery-label">Infinity Pool</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-item-inner g4">
+              <img src="Image/Lobby.jpg" alt="" />
+            </div>
+            <div class="gallery-overlay">
+              <span class="gallery-label">Grand Lobby</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-item-inner g5">
+              <img src="Image/View.jpg" alt="" />
+            </div>
+            <div class="gallery-overlay">
+              <span class="gallery-label">City Views</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div class="reviews-header">
+          <div class="section-tag">Guest Reviews</div>
+          <h2 class="section-title">
+            What Our Guests<br /><em>Are Saying</em>
+          </h2>
+          <div class="overall-rating">
+            <div class="rating-num">4.9</div>
+            <div>
+              <div class="rating-stars">★★★★★</div>
+              <div class="rating-count">Based on 847 reviews</div>
+            </div>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "Absolutely magnificent. The Executive Suite exceeded every
+              expectation — the view, the service, the breakfast. I'll be
+              returning every trip to Lagos."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" style="background: var(--navy)">
+                A
+              </div>
+              <div class="reviewer-info">
+                <strong>Adaeze Okonkwo</strong>
+                <span>Executive Suite · March 2025</span>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "The conference facilities are world-class. We hosted our annual
+              board retreat here and everything was seamless. The staff went
+              above and beyond."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" style="background: #1e3a2e">E</div>
+              <div class="reviewer-info">
+                <strong>Emmanuel Osei</strong>
+                <span>Deluxe Room · February 2025</span>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "Booked directly through their website — easiest process and got a
+              rate lower than Booking.com. The Deluxe room was spacious, clean,
+              and beautifully appointed."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" style="background: #3d1a2e">F</div>
+              <div class="reviewer-info">
+                <strong>Fatima Al-Hassan</strong>
+                <span>Deluxe Room · January 2025</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section id="location">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div class="section-tag">Our Location</div>
+        <h2 class="section-title">At the Heart of<br /><em>Everything</em></h2>
+        <p class="section-sub">
+          Strategically positioned for business travellers and leisure guests
+          alike.
+        </p>
+        <div class="location-layout">
+          <div>
+            <div class="map-placeholder">
+              <div class="map-pin"><img src="Image/Delux.png" alt="" /></div>
+              <span class="map-label">12 Victoria Island Boulevard, Lagos</span>
+            </div>
+          </div>
+          <div>
+            <div class="distances">
+              <div class="distance-item">
+                <div class="icon">
+                  <img
+                    width="100"
+                    height="100"
+                    src="https://img.icons8.com/comic/100/airplane-take-off.png"
+                    alt="airplane-take-off"
+                  />
+                </div>
+                <div class="label">International Airport</div>
+                <div class="value">18 mins</div>
+              </div>
+              <div class="distance-item">
+                <div class="icon">
+                  <img
+                    width="100"
+                    height="100"
+                    src="https://img.icons8.com/comic/100/bus.png"
+                    alt="bus"
+                  />
+                </div>
+                <div class="label">Bus Terminal</div>
+                <div class="value">8 mins</div>
+              </div>
+              <div class="distance-item">
+                <div class="icon">
+                  <img
+                    width="100"
+                    height="100"
+                    src="https://img.icons8.com/comic/100/beach.png"
+                    alt="beach"
+                  />
+                </div>
+                <div class="label">Bar Beach</div>
+                <div class="value">10 mins</div>
+              </div>
+            </div>
+            <div class="attractions-list">
+              <h4>Nearby Attractions</h4>
+              <div class="attraction">
+                <span>National Museum</span><span>2 km away</span>
+              </div>
+              <div class="attraction">
+                <span>Lekki Market</span><span>3 km away</span>
+              </div>
+              <div class="attraction">
+                <span>Eko Atlantic City</span><span>4 km away</span>
+              </div>
+              <div class="attraction">
+                <span>Terra Kulture</span><span>2.5 km away</span>
+              </div>
+              <div class="attraction">
+                <span>Eko Hospital</span><span>1.5 km away</span>
+              </div>
+              <div class="attraction">
+                <span>Nok by Alara</span><span>0.8 km away</span>
+              </div>
+              <div class="attraction">
+                <span>Tarkwa Bay Beach</span><span>15 min ferry</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING FULL -->
+    <section id="booking">
+      <div style="max-width: 900px; margin: 0 auto">
+        <div class="section-tag">Reservations</div>
+        <h2 class="section-title">
+          Book Your Stay<br /><em>Directly with Us</em>
+        </h2>
+        <p class="section-sub">
+          Best rate guaranteed. No booking fees. Instant confirmation.
+        </p>
+
+        <div class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Check-in Date</label>
+              <input type="date" id="b-checkin" />
+            </div>
+            <div class="form-group">
+              <label>Check-out Date</label>
+              <input type="date" id="b-checkout" />
+            </div>
+            <div class="form-group">
+              <label>Number of Guests</label>
+              <select id="b-guests">
+                <option>1 Guest</option>
+                <option selected>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Room Type</label>
+              <select id="b-room" onchange="updateSummary()">
+                <option value="45000">Standard Room — ₦45,000/night</option>
+                <option value="75000">Deluxe Room — ₦75,000/night</option>
+                <option value="120000">Executive Suite — ₦120,000/night</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Adaeze Okonkwo" />
+            </div>
+            <div class="form-group">
+              <label>Phone / WhatsApp</label>
+              <input type="tel" placeholder="+234 800 000 0000" />
+            </div>
+          </div>
+
+          <div class="booking-summary" id="bookingSummary">
+            <div class="summary-row">
+              <span>Room</span><span id="sumRoom">—</span>
+            </div>
+            <div class="summary-row">
+              <span>Duration</span><span id="sumNights">—</span>
+            </div>
+            <div class="summary-row">
+              <span>Room Rate</span><span id="sumRate">—</span>
+            </div>
+            <div class="summary-row">
+              <span>VAT (7.5%)</span><span id="sumTax">—</span>
+            </div>
+            <div class="summary-row">
+              <span>Service Charge</span><span id="sumService">—</span>
+            </div>
+            <div class="summary-row">
+              <span>Total</span><span id="sumTotal">—</span>
+            </div>
+          </div>
+
+          <button class="btn-book-full" onclick="submitBooking()">
+            Confirm Reservation
+          </button>
+          <div class="whatsapp-alt">
+            Prefer to book on WhatsApp?
+            <a href="#" onclick="waBook()" id="waBookLink"
+              >📲 Send booking message</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div class="section-tag">Get in Touch</div>
+        <h2 class="section-title">We're Here<br /><em>For You</em></h2>
+        <div class="contact-layout">
+          <div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Address</h4>
+                <p>12 Victoria Island Boulevard<br />Lagos, Nigeria</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p>
+                  <a href="tel:+2348001234567">+234 800 123 4567</a><br /><a
+                    href="tel:+2348001234568"
+                    >+234 800 123 4568</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <h4>Email</h4>
+                <p>
+                  <a href="mailto:reservations@Deluxhotel.com"
+                    >reservations@Deluxhotel.com</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <h4>Reception Hours</h4>
+                <p>24 hours, 7 days a week</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div style="background: var(--navy); padding: 2.5rem; height: 100%">
+              <h3
+                style="color: white; font-size: 1.8rem; margin-bottom: 0.5rem"
+              >
+                Book via WhatsApp
+              </h3>
+              <p
+                style="
+                  color: rgba(255, 255, 255, 0.5);
+                  font-size: 0.88rem;
+                  margin-bottom: 1.5rem;
+                  line-height: 1.7;
+                "
+              >
+                Many guests prefer WhatsApp booking — it's fast, personal, and
+                you get instant confirmation directly from our reservations
+                team.
+              </p>
+              <a
+                href="https://wa.me/2348001234567?text=Hello%2C%20I%20would%20like%20to%20make%20a%20reservation%20at%20Delux%20Hotel."
+                target="_blank"
+                class="whatsapp-btn"
+              >
+                💬 Chat on WhatsApp
+              </a>
+              <div
+                style="
+                  margin-top: 2rem;
+                  border-top: 1px solid rgba(255, 255, 255, 0.1);
+                  padding-top: 1.5rem;
+                "
+              >
+                <p
+                  style="
+                    color: rgba(255, 255, 255, 0.4);
+                    font-size: 0.82rem;
+                    margin-bottom: 0.5rem;
+                  "
+                >
+                  Typical response time
+                </p>
+                <p
+                  style="
+                    color: var(--gold);
+                    font-family: 'Cormorant Garamond', serif;
+                    font-size: 1.3rem;
+                  "
+                >
+                  Under 10 minutes
+                </p>
+              </div>
+              <div style="margin-top: 1.5rem">
+                <p
+                  style="
+                    color: rgba(255, 255, 255, 0.4);
+                    font-size: 0.82rem;
+                    margin-bottom: 0.5rem;
+                  "
+                >
+                  Follow Us
+                </p>
+                <div style="display: flex; gap: 0.8rem">
+                  <a
+                    href="#"
+                    style="
+                      color: rgba(255, 255, 255, 0.5);
+                      font-size: 0.85rem;
+                      text-decoration: none;
+                    "
+                    onmouseover="this.style.color='#D4AF37'"
+                    onmouseout="this.style.color='rgba(255,255,255,0.5)'"
+                    >Instagram</a
+                  >
+                  <a
+                    href="#"
+                    style="
+                      color: rgba(255, 255, 255, 0.5);
+                      font-size: 0.85rem;
+                      text-decoration: none;
+                    "
+                    onmouseover="this.style.color='#D4AF37'"
+                    onmouseout="this.style.color='rgba(255,255,255,0.5)'"
+                    >Facebook</a
+                  >
+                  <a
+                    href="#"
+                    style="
+                      color: rgba(255, 255, 255, 0.5);
+                      font-size: 0.85rem;
+                      text-decoration: none;
+                    "
+                    onmouseover="this.style.color='#D4AF37'"
+                    onmouseout="this.style.color='rgba(255,255,255,0.5)'"
+                    >Twitter</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="#home">Delux<span>.</span></a>
+          <p>
+            A world-class hotel experience in the heart of Lagos. Where luxury
+            meets authentic Nigerian warmth.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <a href="#rooms">Our Rooms</a>
+          <a href="#amenities">Amenities</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#location">Location</a>
+          <a href="#booking">Book Now</a>
+        </div>
+        <div class="footer-col">
+          <h5>Rooms</h5>
+          <a href="#rooms">Standard Room</a>
+          <a href="#rooms">Deluxe Room</a>
+          <a href="#rooms">Executive Suite</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+2348001234567">+234 800 123 4567</a>
+          <a href="mailto:reservations@Deluxhotel.com"
+            >reservations@Deluxhotel.com</a
+          >
+          <a href="#">Victoria Island, Lagos</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Delux Hotel. All rights reserved.</span>
+        <span>Privacy Policy · Terms & Conditions</span>
+      </div>
+    </footer>
+
+    <!-- ROOM MODAL -->
+    <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+      <div class="modal" id="modalContent">
+        <button
+          class="modal-close"
+          onclick="document.getElementById('modalOverlay').classList.remove('open')"
+        >
+          ✕
+        </button>
+        <p
+          id="modal-tag"
+          style="
+            font-size: 0.72rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+          "
+        ></p>
+        <h3 id="modal-name"></h3>
+        <div class="room-meta" id="modal-meta"></div>
+        <div class="gold-line" style="margin: 1rem 0"></div>
+        <div class="modal-amenities" id="modal-amenities"></div>
+        <div class="modal-price" id="modal-price"></div>
+        <button class="btn-book-full" id="modal-book-btn">
+          Reserve This Room
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
